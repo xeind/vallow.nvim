@@ -5,6 +5,11 @@ fallow for Neovim. See your unused code, duplicates, and health in a native spli
 Powered by [fallow](https://github.com/fallow-rs/fallow), a sub-second static analysis
 engine for JS/TS. No tree-sitter, no LSP, no config needed on the Neovim side.
 
+[XERJ](https://github.com/xerj-org/xerj) chose the Stale Flags commit
+([`c9d7913`](https://github.com/xeind/vallow.nvim/commit/c9d7913)) for its
+[Corpus Hub](https://hub.xerj.org/contributors/xeind), an index that AI coding
+agents search before they write code.
+
 ![vallow panel](vallow-prev.png)
 
 ## Requirements
