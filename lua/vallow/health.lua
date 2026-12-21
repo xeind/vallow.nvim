@@ -50,6 +50,9 @@ end
 
 function M.check()
   vim.health.start("vallow.nvim")
+  vim.health.info(
+    "vallow.nvim gets fixes only. New work happens in Vallow, a terminal app with agent comments: https://github.com/xeind/vallow"
+  )
 
   -- Neovim version
   if vim.fn.has("nvim-0.10") == 1 then

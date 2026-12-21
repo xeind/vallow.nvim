@@ -2,6 +2,14 @@
 
 fallow for Neovim. See your unused code, duplicates, and health in a native split.
 
+> **New work happens in [Vallow](https://github.com/xeind/vallow)**, the terminal
+> app that replaced this plugin's role. It shows the same findings and adds what
+> this plugin does not have: comments on findings that your coding agent (Claude
+> Code, pi, agy) answers in place, handing a finding to an agent, branch review
+> against a base ref, and side-by-side clone compare. It opens files in your
+> `$EDITOR`, so Neovim stays your editor. vallow.nvim still works, but it gets
+> fixes only.
+
 Powered by [fallow](https://github.com/fallow-rs/fallow), a sub-second static analysis
 engine for JS/TS. No tree-sitter, no LSP, no config needed on the Neovim side.
 
